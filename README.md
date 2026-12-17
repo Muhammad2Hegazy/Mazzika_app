@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Muhammad2Hegazy/Mazzika_app/releases/download/v1.14.32/Mazzika-1.14.32.apk">
-    <img src="https://img.shields.io/badge/Download_Mazzika_1.14.32-Android_APK-2ea44f?style=for-the-badge" alt="Download Mazzika APK">
+  <a href="https://github.com/Muhammad2Hegazy/Mazzika_app/releases/download/v1.14.33/Mazzika-1.14.33.apk">
+    <img src="https://img.shields.io/badge/Download_Mazzika_1.14.33-Android_APK-2ea44f?style=for-the-badge" alt="Download Mazzika APK">
   </a>
 </p>
 
@@ -26,14 +26,14 @@
 
 Get the latest version here:
 
-**➡️ [Download Mazzika 1.14.32 (APK)](https://github.com/Muhammad2Hegazy/Mazzika_app/releases/download/v1.14.32/Mazzika-1.14.32.apk)**
+**➡️ [Download Mazzika 1.14.33 (APK)](https://github.com/Muhammad2Hegazy/Mazzika_app/releases/download/v1.14.33/Mazzika-1.14.33.apk)**
 
 Older and future versions are on the [Releases page](https://github.com/Muhammad2Hegazy/Mazzika_app/releases).
 Every APK is signed with the same release key, so updates install right over the previous version.
 
 ## 📱 Install (1 minute)
 
-1. Tap the download link above and open the downloaded `Mazzika-1.14.32.apk`.
+1. Tap the download link above and open the downloaded `Mazzika-1.14.33.apk`.
 2. If Android asks, allow installs for your browser/file manager
    (**Settings → Install unknown apps**).
 3. You may see a Play Protect notice saying the app "may harm your device" —
@@ -66,10 +66,13 @@ Every APK is signed with the same release key, so updates install right over the
   Instagram, Facebook** and more in the Downloads tab: pick the quality, see
   each file's size first, and save it (videos as MP4, songs as MP3 with cover).
   Videos can also be shared straight into Mazzika from any app.
-- **Voice & volume boost** — raise quiet vocals and overall loudness of any
-  local MP3, M4A or WAV song from the song menu or the player. The boosted
-  audio is saved back over the original file, keeping its format, tags and
-  cover art.
+- **Voice & volume boost** - raise quiet vocals and overall loudness of any
+  local MP3, M4A or WAV song from the song menu or the player. It starts on the
+  louder preset, saves the boosted audio back over the original file (format,
+  tags and cover art kept) and reloads playback immediately so you hear the
+  difference.
+- **Now-playing highlight** - the song currently playing stands out in every
+  list with a tinted outlined row, bold title and animated equalizer badge.
 - **Sound your way** — 10-band equalizer with bass/loudness boost and a
   spatial-audio toggle.
 - **Everywhere** — home-screen widget, Android Auto, Bluetooth auto-launch,
@@ -87,10 +90,10 @@ Each release includes a `.sha256` checksum file next to the APK. On a
 computer you can confirm the file is intact:
 
 ```
-Get-FileHash .\Mazzika-1.14.32.apk -Algorithm SHA256
+Get-FileHash .\Mazzika-1.14.33.apk -Algorithm SHA256
 ```
 
-The result must match the value in `Mazzika-1.14.32.apk.sha256`.
+The result must match the value in `Mazzika-1.14.33.apk.sha256`.
 
 ---
 
