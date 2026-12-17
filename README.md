@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Muhammad2Hegazy/Mazzika_app/releases/download/v1.14.29/Mazzika-1.14.29.apk">
-    <img src="https://img.shields.io/badge/Download_Mazzika_1.14.29-Android_APK-2ea44f?style=for-the-badge" alt="Download Mazzika APK">
+  <a href="https://github.com/Muhammad2Hegazy/Mazzika_app/releases/download/v1.14.30/Mazzika-1.14.30.apk">
+    <img src="https://img.shields.io/badge/Download_Mazzika_1.14.30-Android_APK-2ea44f?style=for-the-badge" alt="Download Mazzika APK">
   </a>
 </p>
 
@@ -26,14 +26,14 @@
 
 Get the latest version here:
 
-**➡️ [Download Mazzika 1.14.29 (APK)](https://github.com/Muhammad2Hegazy/Mazzika_app/releases/download/v1.14.29/Mazzika-1.14.29.apk)**
+**➡️ [Download Mazzika 1.14.30 (APK)](https://github.com/Muhammad2Hegazy/Mazzika_app/releases/download/v1.14.30/Mazzika-1.14.30.apk)**
 
 Older and future versions are on the [Releases page](https://github.com/Muhammad2Hegazy/Mazzika_app/releases).
 Every APK is signed with the same release key, so updates install right over the previous version.
 
 ## 📱 Install (1 minute)
 
-1. Tap the download link above and open the downloaded `Mazzika-1.14.29.apk`.
+1. Tap the download link above and open the downloaded `Mazzika-1.14.30.apk`.
 2. If Android asks, allow installs for your browser/file manager
    (**Settings → Install unknown apps**).
 3. You may see a Play Protect notice saying the app "may harm your device" —
@@ -82,10 +82,10 @@ Each release includes a `.sha256` checksum file next to the APK. On a
 computer you can confirm the file is intact:
 
 ```
-Get-FileHash .\Mazzika-1.14.29.apk -Algorithm SHA256
+Get-FileHash .\Mazzika-1.14.30.apk -Algorithm SHA256
 ```
 
-The result must match the value in `Mazzika-1.14.29.apk.sha256`.
+The result must match the value in `Mazzika-1.14.30.apk.sha256`.
 
 ---
 
