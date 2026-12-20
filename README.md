@@ -1,39 +1,49 @@
-﻿<p align="center">
+<p align="center">
   <img src="logo.png" alt="Mazzika logo" width="160">
 </p>
 
 <h1 align="center">Mazzika</h1>
 
 <p align="center">
-  <strong>Your music, your way.</strong><br>
-  A fast, beautiful Android music player — your files, your folders, your playlists,
-  plus YouTube Music streaming, Spotify playlist import, and downloads from your favorite apps.
+  <strong>Your music, your way — on Android and Windows.</strong><br>
+  A fast, beautiful, local-first music player for your phone and your PC:
+  your files, your folders, your playlists, plus YouTube Music streaming,
+  live radio, Jam sessions with friends, and sync between your devices —
+  no account needed.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Muhammad2Hegazy/Mazzika_app/releases/download/v1.14.33/Mazzika-1.14.33.apk">
-    <img src="https://img.shields.io/badge/Download_Mazzika_1.14.33-Android_APK-2ea44f?style=for-the-badge" alt="Download Mazzika APK">
+  <a href="https://github.com/Muhammad2Hegazy/Mazzika_app/releases/latest/download/Mazzika.apk">
+    <img src="https://img.shields.io/badge/Download_for-Android_APK-2ea44f?style=for-the-badge&logo=android&logoColor=white" alt="Download Mazzika for Android (APK)">
+  </a>
+  <a href="https://github.com/Muhammad2Hegazy/Mazzika_app/releases/latest/download/Mazzika-Setup.exe">
+    <img src="https://img.shields.io/badge/Download_for-Windows_Setup-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Mazzika for Windows (Setup)">
   </a>
 </p>
 
 <p align="center">
-  Android 8.0+ &nbsp;•&nbsp; ~21 MB &nbsp;•&nbsp; No account needed &nbsp;•&nbsp; Free
+  Android &nbsp;•&nbsp; Windows &nbsp;•&nbsp; No account needed &nbsp;•&nbsp; Free
+  &nbsp;•&nbsp; Arabic (RTL) &amp; English
 </p>
 
 ---
 
 ## 📥 Download
 
-Get the latest version here:
+Always the latest release, for both platforms:
 
-**➡️ [Download Mazzika 1.14.33 (APK)](https://github.com/Muhammad2Hegazy/Mazzika_app/releases/download/v1.14.33/Mazzika-1.14.33.apk)**
+| Platform | Download |
+| --- | --- |
+| 📱 **Android** | **[Mazzika.apk](https://github.com/Muhammad2Hegazy/Mazzika_app/releases/latest/download/Mazzika.apk)** |
+| 🖥️ **Windows** | **[Mazzika-Setup.exe](https://github.com/Muhammad2Hegazy/Mazzika_app/releases/latest/download/Mazzika-Setup.exe)** |
 
-Older and future versions are on the [Releases page](https://github.com/Muhammad2Hegazy/Mazzika_app/releases).
-Every APK is signed with the same release key, so updates install right over the previous version.
+All versions are on the [Releases page](https://github.com/Muhammad2Hegazy/Mazzika_app/releases).
+Every Android APK is signed with the same release key, so updates install
+right over the previous version.
 
-## 📱 Install (1 minute)
+## 📱 Install on Android (1 minute)
 
-1. Tap the download link above and open the downloaded `Mazzika-1.14.33.apk`.
+1. Tap the Android download link above and open the downloaded `Mazzika.apk`.
 2. If Android asks, allow installs for your browser/file manager
    (**Settings → Install unknown apps**).
 3. You may see a Play Protect notice saying the app "may harm your device" —
@@ -42,61 +52,76 @@ Every APK is signed with the same release key, so updates install right over the
    Mazzika build, signed by the developer.
 4. Open Mazzika and allow access to your music files. Done!
 
+> Coming from **v1.12.3 or older**? Uninstall the old version first (the
+> signing certificate changed after that version), then install the new APK.
+
+## 🖥️ Install on Windows (1 minute)
+
+1. Download **[Mazzika-Setup.exe](https://github.com/Muhammad2Hegazy/Mazzika_app/releases/latest/download/Mazzika-Setup.exe)** and run it.
+2. If Windows SmartScreen appears, click **More info → Run anyway** — this is
+   normal for apps distributed outside the Microsoft Store.
+3. Follow the installer, then open Mazzika and point it at your music folders.
+
 ## ✨ Features
 
+Available on **both Android and Windows** unless noted:
+
 - **Your library, your way** — browse by folders, albums, artists, playlists,
-  favorites and listening history, with multi-select and fast search.
-- **Beautiful player** — living wave seek bar, smooth fades between songs,
-  sleep timer, playback speed, shuffle/repeat, queue editing, and lock-screen
-  / notification controls with artwork.
-- **Double-tap to skip** — double-tap the artwork's left side to go back 5
-  seconds, right side to jump forward 5 seconds.
+  favorites and listening history, with multi-select, fast search, smart
+  playlists and listening insights.
+- **Beautiful player** — synced lyrics, crossfade/gapless playback, sleep
+  timer, playback speed, shuffle/repeat, a full Up Next queue page, and many
+  visual styles to choose from.
 - **YT Music streaming** — search and stream songs in the YT Music tab without
-  saving them; results are ranked by relevance and scrolling loads the
-  artist's full catalog.
-- **Spotify import** — paste a playlist link to build a local playlist, or tap
-  **Play online** to save the whole playlist into your library and stream it
-  (locally matched songs play from disk, the rest stream ad-free).
-- **Download songs as MP3** — while a stream plays, the player's download
-  button saves it as MP3 320K **with its cover art embedded**. Playlists have
-  **Download all**: one song at a time into the playlist's folder, skipping
-  failures and anything already saved. Downloads keep running when
-  Mazzika is closed or swiped away.
-- **Download from links** — paste links from **X / Twitter, TikTok, YouTube,
-  Instagram, Facebook** and more in the Downloads tab: pick the quality, see
-  each file's size first, and save it (videos as MP4, songs as MP3 with cover).
-  Videos can also be shared straight into Mazzika from any app.
-- **Voice & volume boost** - raise quiet vocals and overall loudness of any
-  local MP3, M4A or WAV song from the song menu or the player. It starts on the
-  louder preset, saves the boosted audio back over the original file (format,
-  tags and cover art kept) and reloads playback immediately so you hear the
-  difference.
-- **Now-playing highlight** - the song currently playing stands out in every
-  list with a tinted outlined row, bold title and animated equalizer badge.
-- **Sound your way** — 10-band equalizer with bass/loudness boost and a
-  spatial-audio toggle.
-- **Everywhere** — home-screen widget, Android Auto, Bluetooth auto-launch,
-  launcher shortcuts, and backup/restore of your library.
+  saving them, add them to playlists, or download them as MP3 320K with cover
+  art embedded. Spotify playlists can be imported by link too.
+- **Download from links** — paste links from **YouTube, TikTok, X / Twitter,
+  Instagram, Facebook** and more: pick the quality, see each file's size
+  first, and save it (videos as MP4, songs as MP3 with cover).
+- **Live radio** — real LIVE stations by country, favorites, and a radio
+  recorder that saves broadcasts to a folder you choose.
+- **Jam with friends** — start a Jam session from any song or playlist and
+  share the link; everyone listens together in sync, and guests can queue
+  songs.
+- **QR device sync** — pair your phone and PC by scanning a QR code (no
+  accounts): favorites, playlists, history, insights and settings sync
+  between your Mazzika devices.
+- **Send songs device-to-device** — share the actual local song file from one
+  Mazzika to another, straight from the song menu.
+- **Party mode** — guests on your network open a link and add songs to the
+  queue.
+- **Sound your way** — 10-band equalizer with bass/loudness boost and presets,
+  loudness normalization, and a voice & volume boost for quiet songs.
+- **Backup & restore** — back up your library data and settings and restore
+  them anytime.
+
+**Android extras:** home-screen widgets, Android Auto, lock-screen and
+notification controls with artwork, Bluetooth auto-launch, and launcher
+shortcuts.
 
 ## 🔄 Updating
 
-Open **Settings → App updates → Check** inside Mazzika, or simply download
-the newest APK from the [Releases page](https://github.com/Muhammad2Hegazy/Mazzika_app/releases)
-and install it over the old one — your playlists and favorites stay put.
+Mazzika checks for updates itself — open **Settings → Check for updates** (or
+just wait for the update prompt) and tap **Download / Install**. You can also
+grab the newest build anytime from the download links above or the
+[Releases page](https://github.com/Muhammad2Hegazy/Mazzika_app/releases) and
+install it over the old one — your playlists and favorites stay put.
 
 ## ✔️ Verify your download (optional)
 
-Each release includes a `.sha256` checksum file next to the APK. On a
-computer you can confirm the file is intact:
+Each release includes `.sha256` checksum files next to the APK and the Setup.
+On a computer you can confirm a file is intact:
 
 ```
-Get-FileHash .\Mazzika-1.14.33.apk -Algorithm SHA256
+Get-FileHash .\Mazzika.apk -Algorithm SHA256
+Get-FileHash .\Mazzika-Setup.exe -Algorithm SHA256
 ```
 
-The result must match the value in `Mazzika-1.14.33.apk.sha256`.
+The result must match the value in the matching `.sha256` file in the release.
 
 ---
 
 <p align="center">
-  Made with ❤️ for music lovers. &nbsp;•&nbsp; Mazzika — your music, your way.
+  Made with ❤️ for music lovers. &nbsp;•&nbsp; Mazzika — your music, your way,
+  on Android and Windows.
 </p>
