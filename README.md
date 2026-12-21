@@ -125,3 +125,14 @@ The result must match the value in the matching `.sha256` file in the release.
   Made with ❤️ for music lovers. &nbsp;•&nbsp; Mazzika — your music, your way,
   on Android and Windows.
 </p>
+
+## Repositories
+| Repo | Visibility | Purpose |
+| --- | --- | --- |
+| [Mazzika](https://github.com/Muhammad2Hegazy/Mazzika) | Private | Android source code |
+| [Mazzika_Windows](https://github.com/Muhammad2Hegazy/Mazzika_Windows) | Private | Windows source code |
+| [Mazzika_app](https://github.com/Muhammad2Hegazy/Mazzika_app) | Public | Downloads and releases only |
+
+## Workflow
+Branches + Pull Requests only - see [CONTRIBUTING.md](CONTRIBUTING.md).
+
